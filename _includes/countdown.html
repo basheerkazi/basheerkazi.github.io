@@ -1,5 +1,5 @@
 {% include t.html %}<section class="cdwrap" aria-label="{{ t.cd_title }}">
-{% assign cds = "ssc,hsc" | split: "," %}{% for c in cds %}{% if c == "ssc" %}{% assign h = t.cd_ssc %}{% assign dt = t.cd_ssc_date %}{% assign tg = "2027-02-15T00:00:00+05:30" %}{% assign pr = "2027-01-28T00:00:00+05:30" %}{% else %}{% assign h = t.cd_hsc %}{% assign dt = t.cd_hsc_date %}{% assign tg = "2027-02-08T00:00:00+05:30" %}{% assign pr = "2027-01-20T00:00:00+05:30" %}{% endif %}
+{% assign cds = "ssc,hsc" | split: "," %}{% for c in cds %}{% if c == "ssc" %}{% assign h = t.cd_ssc %}{% assign dt = t.cd_ssc_date %}{% assign tg = "2027-02-15T00:00:00+05:30" %}{% assign pr = "" %}{% else %}{% assign h = t.cd_hsc %}{% assign dt = t.cd_hsc_date %}{% assign tg = "2027-02-08T00:00:00+05:30" %}{% assign pr = "" %}{% endif %}
 <div class="cd" data-target="{{ tg }}" data-prac="{{ pr }}">
 <div class="cd-h">{{ h }}</div>
 <div class="cd-date">{{ dt }}</div>
