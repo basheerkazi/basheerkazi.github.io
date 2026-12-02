@@ -1,0 +1,66 @@
+# AHILLA admin panel: turn an app section on or off.
+# GitHub > this repository > Actions > "AHILLA: switch a section" >
+# Run workflow > pick the section and On/Off > Run workflow.
+# Phones pick up the change the next time the app opens (no app update).
+name: "AHILLA: switch a section"
+
+on:
+  workflow_dispatch:
+    inputs:
+      section:
+        description: "Section"
+        required: true
+        type: choice
+        options:
+          - meeras
+          - islamicInfo
+          - hijama
+          - islamicEvents
+          - privateDates
+          - healthReminder
+          - dayInfo
+          - familyToday
+          - duas
+          - tasbih
+          - names99
+          - zakat
+          - qibla
+          - dateConverter
+          - holidays
+          - familyWall
+          - feedback
+          - quran
+      state:
+        description: "Turn it"
+        required: true
+        type: choice
+        options:
+          - "on"
+          - "off"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ahilla-switch
+  cancel-in-progress: false
+
+jobs:
+  switch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update ahilla/moon.json
+        run: python3 tools/ahilla_switch.py "${{ inputs.section }}" "${{ inputs.state }}"
+      - name: Publish
+        run: |
+          git config user.name "AHILLA switch"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ahilla/moon.json
+          if git diff --cached --quiet; then
+            echo "No change: ${{ inputs.section }} was already ${{ inputs.state }}."
+          else
+            git commit -m "AHILLA: turn ${{ inputs.section }} ${{ inputs.state }}"
+            git push
+          fi

@@ -49,6 +49,14 @@
   "holidays": true,
   "familyWall": true,
   "feedback": true,
-  "quran": true
+  "quran": true,
+  "meeras": false,
+  "islamicInfo": false,
+  "hijama": false,
+  "islamicEvents": false,
+  "privateDates": false,
+  "healthReminder": false,
+  "dayInfo": false,
+  "familyToday": false
  }
 }
