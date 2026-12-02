@@ -24,7 +24,11 @@ def main():
         feed = json.load(f)
     feats = feed.setdefault("features", {})
     old = feats.get(key)
-    feats[key] = state == "on"
+    new = state == "on"
+    if old == new:
+        print(f"{key} is already {state}. Nothing to change.")
+        return
+    feats[key] = new
     feed["updated"] = (dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30)))
                        .replace(microsecond=0).isoformat())
     with open(path, "w", encoding="utf-8") as f:
