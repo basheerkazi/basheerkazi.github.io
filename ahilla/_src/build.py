@@ -26,6 +26,9 @@ T = [
      'content="AHILLA भारत के मुस्लिम परिवारों के लिए इस्लामी कैलेंडर ऐप है: आपकी चाँद कमेटी की हिजरी तारीख़ें, नमाज़ के शुरू और ख़त्म होने का वक़्त, क़िबला, रमज़ान की उलटी गिनती, 99 दुआएँ और तस्बीह, ज़कात कैलकुलेटर। अंग्रेज़ी, हिंदी और उर्दू में। जनवरी 2027 में Google Play पर।"',
      'content="AHILLA ہندوستان کے مسلم خاندانوں کے لیے اسلامی کیلنڈر ایپ ہے: آپ کی رؤیت ہلال کمیٹی کی ہجری تاریخیں، نماز کے شروع اور ختم ہونے کا وقت، قبلہ، رمضان کی الٹی گنتی، 99 دعائیں اور تسبیح، زکوٰۃ کیلکولیٹر۔ انگریزی، ہندی اور اردو میں۔ جنوری 2027 میں Google Play پر۔"'),
 
+    # footer: Knowledge Base link
+    ('<a href="guide/">Knowledge Base</a>', '<a href="guide/">ज़ख़ीरा-ए-मालूमात</a>', '<a href="guide/">ذخیرۂ معلومات</a>'),
+
     # tools
     ('<a href="#tools">Tools</a>', '<a href="#tools">टूल्स</a>', '<a href="#tools">ٹولز</a>'),
     ("Everyday tools", "रोज़ के काम के टूल्स", "روزمرہ کے ٹولز"),
@@ -356,7 +359,7 @@ def build(lang):
     s = s.replace("</style>", (UR_CSS if lang == "ur" else HI_CSS) + "</style>", 1)
     s = s.replace('content="https://basheerkazi.github.io/ahilla/"', f'content="https://basheerkazi.github.io/ahilla/{lang}/"')
     # assets live one folder up
-    for a in ('src="img/', 'href="img/', 'href="downloads/', 'href="privacy.html', 'href="terms.html'):
+    for a in ('src="img/', 'href="img/', 'href="downloads/', 'href="privacy.html', 'href="terms.html', 'href="guide/'):
         s = s.replace(a, a.replace('="', '="../'))
     return s
 
