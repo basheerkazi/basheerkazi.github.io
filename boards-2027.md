@@ -18,6 +18,7 @@ Bookmark this page and share it with any family that has a child in the boards t
 | --- | --- |
 | HSC (Class 12) practicals, orals, internal assessment | Set by your school |
 | HSC (Class 12) written papers | 8 Feb to 11 Mar 2027 |
+| HSC (Class 12) online subject exams (Information Technology, General Knowledge) | 12, 13, 15 Mar (IT); 16, 17, 18 Mar (GK) 2027 |
 | SSC (Class 10) practicals, orals, internal assessment | Set by your school |
 | SSC (Class 10) written papers | 15 Feb to 15 Mar 2027 |
 | Subject-wise timetable | Released. The dates on this page match it. |
