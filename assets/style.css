@@ -119,3 +119,11 @@ body{padding-bottom:70px}
 @media(max-width:480px){.bot-btn span{display:none}.bot-btn{padding:12px}}
 @media print{.bot-btn,.bot-panel{display:none}}
 body{padding-bottom:140px}
+/* Common mistakes (pitfall) box for career pages: _includes/pitfalls.html */
+.pitfalls{background:#FFF8F0;border:1px solid var(--line);border-left:5px solid #C0392B;border-radius:10px;padding:14px 18px;margin:22px 0}
+.pitfalls .pf-kick{font-size:13px;font-weight:700;color:#C0392B;text-transform:uppercase;letter-spacing:.3px;margin:0}
+.pitfalls h3{margin:2px 0 8px;color:var(--navy)}
+.pitfalls ul{margin:0;padding-inline-start:20px}
+.pitfalls li{margin:8px 0}
+.pitfalls .pf-fix{display:block;color:var(--muted);font-size:15px}
+[dir=rtl] .pitfalls{border-left:1px solid var(--line);border-right:5px solid #C0392B}
