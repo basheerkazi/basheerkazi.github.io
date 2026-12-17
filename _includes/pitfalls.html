@@ -1,0 +1,24 @@
+{%- comment -%}
+Common-mistakes box for career pages.
+Usage: list items in the page front matter, then include:
+  pitfalls_title: Common mistakes      (optional)
+  pitfalls:
+    - mistake: Applying to 200 jobs with one CV
+      fix: Send 20 tailored applications instead
+  ...
+  {% include pitfalls.html %}
+Or pass items directly: {% include pitfalls.html items=page.other_list title="..." %}
+{%- endcomment -%}
+{%- assign pf_items = include.items | default: page.pitfalls -%}
+{%- assign pf_title = include.title | default: page.pitfalls_title | default: "Common mistakes to avoid" -%}
+{%- if pf_items -%}
+<aside class="pitfalls" aria-label="{{ pf_title }}">
+  <p class="pf-kick">Watch out</p>
+  <h3>{{ pf_title }}</h3>
+  <ul>
+  {%- for p in pf_items %}
+    <li><strong>{{ p.mistake }}</strong>{% if p.fix %}<span class="pf-fix">Do this instead: {{ p.fix }}</span>{% endif %}</li>
+  {%- endfor %}
+  </ul>
+</aside>
+{%- endif -%}
