@@ -13,7 +13,7 @@ import sys
 KEYS = ["duas", "tasbih", "names99", "zakat", "qibla", "dateConverter",
         "holidays", "familyWall", "feedback", "quran",
         "meeras", "islamicInfo", "hijama", "islamicEvents", "privateDates",
-        "healthReminder", "dayInfo", "familyToday"]
+        "healthReminder", "dayInfo", "familyToday", "amaal", "knowledgeBase"]
 
 def main():
     key, state = sys.argv[1], sys.argv[2].lower()
