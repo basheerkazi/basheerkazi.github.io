@@ -12,6 +12,8 @@ on:
         required: true
         type: choice
         options:
+          - amaal
+          - knowledgeBase
           - meeras
           - islamicInfo
           - hijama
