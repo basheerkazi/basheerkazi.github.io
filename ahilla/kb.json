@@ -1,0 +1,372 @@
+{
+ "_note": "Knowledge Base (item 44/46, 17 Dec). Sections and items. Types: topic (assets/islamic_info.json), page (pages below), screen (an app screen), link (outside site, opens in the browser). The website copy at ahilla/kb.json, when present, replaces this file so links can change without an app update. Every outside link is checked by the scholar.",
+ "version": 1,
+ "sections": [
+  {
+   "id": "worship",
+   "title": {
+    "en": "Worship",
+    "hi": "इबादत",
+    "ur": "عبادت"
+   },
+   "items": [
+    {
+     "type": "topic",
+     "id": "taharah"
+    },
+    {
+     "type": "topic",
+     "id": "nafl"
+    },
+    {
+     "type": "topic",
+     "id": "janaza"
+    },
+    {
+     "type": "page",
+     "id": "prayerGuide"
+    }
+   ]
+  },
+  {
+   "id": "ramadan",
+   "title": {
+    "en": "Ramadan",
+    "hi": "रमज़ान",
+    "ur": "رمضان"
+   },
+   "items": [
+    {
+     "type": "page",
+     "id": "ramadanGuide"
+    }
+   ]
+  },
+  {
+   "id": "zakat",
+   "title": {
+    "en": "Zakat and inheritance",
+    "hi": "ज़कात और विरासत",
+    "ur": "زکوٰۃ اور وراثت"
+   },
+   "items": [
+    {
+     "type": "screen",
+     "id": "zakat"
+    },
+    {
+     "type": "screen",
+     "id": "meeras"
+    }
+   ]
+  },
+  {
+   "id": "hajj",
+   "title": {
+    "en": "Haj and Umrah",
+    "hi": "हज और उमरा",
+    "ur": "حج اور عمرہ"
+   },
+   "items": [
+    {
+     "type": "topic",
+     "id": "hajjUmrah"
+    },
+    {
+     "type": "link",
+     "url": "https://hajumrahguide.in/",
+     "title": {
+      "en": "Haj and Umrah Guide",
+      "hi": "हज और उमरा गाइड",
+      "ur": "حج اور عمرہ گائیڈ"
+     },
+     "sub": {
+      "en": "hajumrahguide.in · step by step for Indian pilgrims",
+      "hi": "hajumrahguide.in",
+      "ur": "hajumrahguide.in"
+     }
+    },
+    {
+     "type": "link",
+     "url": "https://hajcommittee.gov.in/",
+     "title": {
+      "en": "Haj Committee of India",
+      "hi": "हज कमेटी ऑफ़ इंडिया",
+      "ur": "حج کمیٹی آف انڈیا"
+     },
+     "sub": {
+      "en": "Official: applications, dates, circulars",
+      "hi": "सरकारी: आवेदन, तारीख़ें",
+      "ur": "سرکاری: درخواست، تاریخیں"
+     }
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "title": {
+    "en": "Family life",
+    "hi": "घर-परिवार",
+    "ur": "گھر اور خاندان"
+   },
+   "items": [
+    {
+     "type": "topic",
+     "id": "marriage"
+    },
+    {
+     "type": "topic",
+     "id": "parenting"
+    },
+    {
+     "type": "topic",
+     "id": "neighbours"
+    },
+    {
+     "type": "topic",
+     "id": "ayadatTaziyat"
+    }
+   ]
+  },
+  {
+   "id": "quran",
+   "title": {
+    "en": "Qur'an",
+    "hi": "क़ुरआन",
+    "ur": "قرآن"
+   },
+   "items": [
+    {
+     "type": "topic",
+     "id": "quranInfo"
+    },
+    {
+     "type": "link",
+     "url": "https://quran.com/",
+     "title": {
+      "en": "Read the Qur'an online",
+      "hi": "क़ुरआन ऑनलाइन पढ़ें",
+      "ur": "قرآن آن لائن پڑھیں"
+     },
+     "sub": {
+      "en": "quran.com · with translations",
+      "hi": "quran.com",
+      "ur": "quran.com"
+     }
+    }
+   ]
+  },
+  {
+   "id": "names",
+   "title": {
+    "en": "Names",
+    "hi": "नाम",
+    "ur": "نام"
+   },
+   "items": [
+    {
+     "type": "screen",
+     "id": "names99"
+    },
+    {
+     "type": "topic",
+     "id": "prophetNames"
+    }
+   ]
+  },
+  {
+   "id": "about",
+   "title": {
+    "en": "About AHILLA",
+    "hi": "AHILLA के बारे में",
+    "ur": "AHILLA کے بارے میں"
+   },
+   "items": [
+    {
+     "type": "page",
+     "id": "datesGuide"
+    },
+    {
+     "type": "page",
+     "id": "duaGuide"
+    },
+    {
+     "type": "page",
+     "id": "helpGuide"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "id": "ramadanGuide",
+   "icon": "spa",
+   "title": {
+    "en": "Ramadan in AHILLA",
+    "hi": "AHILLA में रमज़ान",
+    "ur": "AHILLA میں رمضان"
+   },
+   "intro": {
+    "en": "What the Ramadan screen and widget show, and the wording our scholar approved."
+   },
+   "points": [
+    {
+     "en": "Sehri ends at Fajr time and iftar is at Maghrib, for your city.",
+     "ref": ""
+    },
+    {
+     "en": "Ramadan begins at Maghrib the evening before the first fast, and the dates follow the moon committee you chose.",
+     "ref": ""
+    },
+    {
+     "en": "The three Ashra (Rahmat, Maghfirat, Najat) are traditional descriptions. Mercy, forgiveness and protection from the Fire are sought throughout Ramadan.",
+     "ref": "Traditional"
+    },
+    {
+     "en": "Seek Laylat ul Qadr in the last ten nights of Ramadan, especially the odd-numbered nights.",
+     "ref": "Bukhari 2017"
+    },
+    {
+     "en": "The intention for the fast is in the heart. No fixed words are required.",
+     "ref": ""
+    },
+    {
+     "en": "The iftar dua \"Allahumma laka sumtu\" is commonly recited. Its narration is weak, so it is tagged Traditional.",
+     "ref": "Abu Dawud 2358"
+    }
+   ]
+  },
+  {
+   "id": "datesGuide",
+   "icon": "menu_book",
+   "title": {
+    "en": "How AHILLA works out dates",
+    "hi": "AHILLA तारीख़ें कैसे निकालता है",
+    "ur": "AHILLA تاریخیں کیسے نکالتا ہے"
+   },
+   "intro": {
+    "en": "Why the Hijri date in AHILLA can differ from other calendars."
+   },
+   "points": [
+    {
+     "en": "The Islamic day starts at Maghrib, so the Hijri date changes at sunset, not at midnight.",
+     "ref": ""
+    },
+    {
+     "en": "Each month starts when the moon committee you follow announces the new moon. Until then, AHILLA shows a calculated date and marks it.",
+     "ref": ""
+    },
+    {
+     "en": "You can choose your committee in Settings. Different committees can announce on different days.",
+     "ref": ""
+    },
+    {
+     "en": "If your local masjid follows another date, use the Hijri adjustment in Settings to move it by a day.",
+     "ref": ""
+    }
+   ]
+  },
+  {
+   "id": "prayerGuide",
+   "icon": "mosque",
+   "title": {
+    "en": "Prayer times explained",
+    "hi": "नमाज़ के औक़ात की वज़ाहत",
+    "ur": "نماز کے اوقات کی وضاحت"
+   },
+   "intro": {
+    "en": "How AHILLA calculates prayer times."
+   },
+   "points": [
+    {
+     "en": "Method: University of Islamic Sciences, Karachi (UISK). Fajr and Isha at 18 degrees below the horizon.",
+     "ref": ""
+    },
+    {
+     "en": "Asr: Hanafi by default. You can switch to Shafi'i in Settings.",
+     "ref": ""
+    },
+    {
+     "en": "In Saudi Arabia the app uses Umm al-Qura: Isha 90 minutes after Maghrib, 120 in Ramadan.",
+     "ref": ""
+    },
+    {
+     "en": "Each prayer shows a start and an end. The short times when salah should not be prayed (sunrise, zawal, sunset) are marked.",
+     "ref": ""
+    },
+    {
+     "en": "Times are calculated, so your masjid's jamaat time may be a little later. Follow your masjid for jamaat.",
+     "ref": ""
+    }
+   ]
+  },
+  {
+   "id": "duaGuide",
+   "icon": "favorite",
+   "title": {
+    "en": "How we chose and labelled the duas",
+    "hi": "दुआएँ कैसे चुनी और लेबल की गईं",
+    "ur": "دعائیں کیسے چنی اور لیبل کی گئیں"
+   },
+   "intro": {
+    "en": "Every dua carries one label and a source line."
+   },
+   "points": [
+    {
+     "en": "Established: from the Qur'an, or a sahih or hasan hadith.",
+     "ref": ""
+    },
+    {
+     "en": "Hanafi practice: accepted by recognised Hanafi scholars.",
+     "ref": ""
+    },
+    {
+     "en": "Traditional: weak narrations, items scholars grade differently, and general duas. No reward is promised for these.",
+     "ref": ""
+    },
+    {
+     "en": "The collection follows the occasions of Masnoon Duain by Maulana Ashiq Ilahi Bulandshahri, and was reviewed by our scholars.",
+     "ref": ""
+    },
+    {
+     "en": "Qur'anic text is taken unchanged from the Quranic Universal Library in Indo-Pak script. It is never typed by hand.",
+     "ref": ""
+    }
+   ]
+  },
+  {
+   "id": "helpGuide",
+   "icon": "self_improvement",
+   "title": {
+    "en": "Help and FAQ",
+    "hi": "मदद और सवाल-जवाब",
+    "ur": "مدد اور سوال جواب"
+   },
+   "intro": {
+    "en": "Quick fixes for common problems."
+   },
+   "points": [
+    {
+     "en": "Alerts not coming? Allow notifications for AHILLA, turn off battery saver for it, and allow 'Alarms and reminders' in phone settings.",
+     "ref": ""
+    },
+    {
+     "en": "Wrong times? Check your city in Settings, or tap 'Use my location'.",
+     "ref": ""
+    },
+    {
+     "en": "Hijri date one day off? Check your moon committee, or use the Hijri adjustment in Settings.",
+     "ref": ""
+    },
+    {
+     "en": "Widget not updating? Open the app once. Widgets refresh every 30 minutes and at each prayer.",
+     "ref": ""
+    },
+    {
+     "en": "Something else? Use the faces row on Today or More > Send feedback.",
+     "ref": ""
+    }
+   ]
+  }
+ ]
+}

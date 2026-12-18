@@ -57,6 +57,6 @@
   "privateDates": false,
   "healthReminder": false,
   "dayInfo": false,
-  "familyToday": false
+  "familyToday": false, "plusForAll": true, "familyLife": true, "masjidConnect": true
  }
 }
