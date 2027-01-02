@@ -19,12 +19,12 @@ SRC = (HERE / "index.en.html").read_text(encoding="utf-8")
 # (English, Hindi, Urdu). Longer strings are replaced first.
 T = [
     # head
-    ("<title>AHILLA · The Islamic calendar that starts your day at Maghrib</title>",
-     "<title>AHILLA · इस्लामी कैलेंडर जिसका दिन मग़रिब से शुरू होता है</title>",
-     "<title>AHILLA · اسلامی کیلنڈر جس کا دن مغرب سے شروع ہوتا ہے</title>"),
-    ('content="AHILLA is an Islamic calendar app for Indian Muslim families: Hijri dates from your moon committee, prayer start and end times, Qibla finder, Ramadan countdown, 99 duas with a tasbih, Zakat calculator and family dates. English, Hindi and Urdu. Coming to Google Play in January 2027."',
-     'content="AHILLA भारत के मुस्लिम परिवारों के लिए इस्लामी कैलेंडर ऐप है: आपकी चाँद कमेटी की हिजरी तारीख़ें, नमाज़ के शुरू और ख़त्म होने का वक़्त, क़िबला, रमज़ान की उलटी गिनती, 99 दुआएँ और तस्बीह, ज़कात कैलकुलेटर। अंग्रेज़ी, हिंदी और उर्दू में। जनवरी 2027 में Google Play पर।"',
-     'content="AHILLA ہندوستان کے مسلم خاندانوں کے لیے اسلامی کیلنڈر ایپ ہے: آپ کی رؤیت ہلال کمیٹی کی ہجری تاریخیں، نماز کے شروع اور ختم ہونے کا وقت، قبلہ، رمضان کی الٹی گنتی، 99 دعائیں اور تسبیح، زکوٰۃ کیلکولیٹر۔ انگریزی، ہندی اور اردو میں۔ جنوری 2027 میں Google Play پر۔"'),
+    ("AHILLA Family: Hijri and Life · Islamic calendar app",
+     "AHILLA Family: Hijri and Life · इस्लामी कैलेंडर ऐप",
+     "AHILLA Family: Hijri and Life · اسلامی کیلنڈر ایپ"),
+    ('content="AHILLA Family is an Islamic calendar app for Indian Muslim families: Hijri dates from your moon committee, prayer start and end times, Qibla finder, Ramadan countdown, 99 duas with a tasbih, Zakat calculator and family dates. English, Hindi and Urdu. Coming to Google Play in January 2027."',
+     'content="AHILLA Family भारत के मुस्लिम परिवारों के लिए इस्लामी कैलेंडर ऐप है: आपकी चाँद कमेटी की हिजरी तारीख़ें, नमाज़ के शुरू और ख़त्म होने का वक़्त, क़िबला, रमज़ान की उलटी गिनती, 99 दुआएँ और तस्बीह, ज़कात कैलकुलेटर। अंग्रेज़ी, हिंदी और उर्दू में। जनवरी 2027 में Google Play पर।"',
+     'content="AHILLA Family ہندوستان کے مسلم خاندانوں کے لیے اسلامی کیلنڈر ایپ ہے: آپ کی رؤیت ہلال کمیٹی کی ہجری تاریخیں، نماز کے شروع اور ختم ہونے کا وقت، قبلہ، رمضان کی الٹی گنتی، 99 دعائیں اور تسبیح، زکوٰۃ کیلکولیٹر۔ انگریزی، ہندی اور اردو میں۔ جنوری 2027 میں Google Play پر۔"'),
 
     # tools
     ('<a href="#tools">Tools</a>', '<a href="#tools">टूल्स</a>', '<a href="#tools">ٹولز</a>'),
